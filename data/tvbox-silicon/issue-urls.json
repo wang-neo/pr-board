@@ -109,6 +109,14 @@
       "name": "all.m3u"
     },
     {
+      "url": "http://192.168.8.10:8767",
+      "name": "192.168.8.10"
+    },
+    {
+      "url": "http://192.168.8.11:8767",
+      "name": "192.168.8.11"
+    },
+    {
       "url": "http://192.168.8.11:8767/all.m3u",
       "name": "all.m3u"
     },
@@ -165,6 +173,14 @@
       "name": "api.json"
     },
     {
+      "url": "http://cat.999888123.xyz",
+      "name": "cat.999888123.xyz"
+    },
+    {
+      "url": "http://cat.999888987.xyz",
+      "name": "cat.999888987.xyz"
+    },
+    {
       "url": "http://cat.xn--4kq62z5rby2qupq9ub.top",
       "name": "cat.xn--4kq62z5rby2qupq9ub.top"
     },
@@ -197,6 +213,10 @@
       "name": "my_ext.json"
     },
     {
+      "url": "http://jackyronin.vip:2233",
+      "name": "jackyronin.vip"
+    },
+    {
       "url": "http://jackyronin.vip:2233/t4/config.json",
       "name": "config.json"
     },
@@ -207,6 +227,10 @@
     {
       "url": "http://new.xn--4kq62z5rby2qupq9ub.top",
       "name": "new.xn--4kq62z5rby2qupq9ub.top"
+    },
+    {
+      "url": "http://nm.4688888.xyz",
+      "name": "nm.4688888.xyz"
     },
     {
       "url": "http://tv.nxog.top/m",
@@ -315,6 +339,10 @@
     {
       "url": "http://zhouyu713.gicp.net:53666/api/tvbox/config?format=json",
       "name": "zhouyu713.gicp.net"
+    },
+    {
+      "url": "http://ztha.top",
+      "name": "ztha.top"
     },
     {
       "url": "https://0.12yue.de5.net",
@@ -427,6 +455,10 @@
     {
       "url": "https://700sjro44343.vicp.fun/eggp/0415/tv.php",
       "name": "tv.php"
+    },
+    {
+      "url": "https://8815.kstore.vip",
+      "name": "8815.kstore.vip"
     },
     {
       "url": "https://8815.kstore.vip/tvbox/wmz",
@@ -627,6 +659,10 @@
     {
       "url": "https://clun.top/fun.json",
       "name": "fun.json"
+    },
+    {
+      "url": "https://cnb.cool",
+      "name": "cnb.cool"
     },
     {
       "url": "https://community.firecore.com/t/does-complete-uhd-blu-ray-isos-playback-work/16951",
@@ -1245,6 +1281,10 @@
       "name": "demo.json"
     },
     {
+      "url": "https://gh.aptv.app",
+      "name": "gh.aptv.app"
+    },
+    {
       "url": "https://gh.aptv.app/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "name": "iptv.m3u"
     },
@@ -1343,6 +1383,10 @@
     {
       "url": "https://gist.githubusercontent.com/zhaobin1222zz-code/b79ff16fd9619318c491459a75077758/raw/a140cc96f8399dd902c42a0fc0f3db833db161ef/gistfile1.txt",
       "name": "gistfile1.txt"
+    },
+    {
+      "url": "https://gitee.com",
+      "name": "gitee.com"
     },
     {
       "url": "https://gitee.com/lwr851/live/raw/master/iptv.m3u",
@@ -1709,6 +1753,10 @@
       "name": "mtv.zhcn.xyz"
     },
     {
+      "url": "https://mursor.ottiptv.cc",
+      "name": "mursor.ottiptv.cc"
+    },
+    {
       "url": "https://mursor.ottiptv.cc/iptv.m3u?userid=***&sign=***&auth_token=***",
       "name": "iptv.m3u"
     },
@@ -1727,6 +1775,10 @@
     {
       "url": "https://nba.3691065.site/sub?token=***",
       "name": "nba.3691065.site"
+    },
+    {
+      "url": "https://nm.4688888.xyz",
+      "name": "nm.4688888.xyz"
     },
     {
       "url": "https://nxog.tvdog.top",
@@ -1791,6 +1843,10 @@
     {
       "url": "https://plugins.carsonn.works/",
       "name": "plugins.carsonn.works"
+    },
+    {
+      "url": "https://qist.wyfc.qzz.io",
+      "name": "qist.wyfc.qzz.io"
     },
     {
       "url": "https://qist.wyfc.qzz.io/fty.json",
@@ -2089,6 +2145,10 @@
       "name": "t.me"
     },
     {
+      "url": "https://tfapp.cn/subscriptions/dianshijia.m3u在手机端m3uhub上确认可用",
+      "name": "tfapp.cn"
+    },
+    {
       "url": "https://tgbot-sub.sharewithyou.dpdns.org/sub?token=***",
       "name": "tgbot-sub.sharewithyou.dpdns.org"
     },
@@ -2257,6 +2317,10 @@
       "name": "xn--8owq8u.com"
     },
     {
+      "url": "https://xn--cnq85d.52011.top",
+      "name": "xn--cnq85d.52011.top"
+    },
+    {
       "url": "https://xy.lucky-boy.cn:9889/tvbox/my_ext_jar.json",
       "name": "my_ext_jar.json"
     },
@@ -2303,6 +2367,10 @@
     {
       "url": "https://ztha.top/TVBox/thdjk.json",
       "name": "thdjk.json"
+    },
+    {
+      "url": "https://zthaa.top",
+      "name": "zthaa.top"
     },
     {
       "url": "https://你的域名/TOKEN",
