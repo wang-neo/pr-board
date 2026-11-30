@@ -65,6 +65,10 @@
       "name": "192.168.1.10"
     },
     {
+      "url": "http://192.168.1.39:8888/bgcode/",
+      "name": "192.168.1.39"
+    },
+    {
       "url": "http://192.168.10.1:5432/playlist.m3u",
       "name": "playlist.m3u"
     },
@@ -139,6 +143,10 @@
     {
       "url": "http://38.134.40.167:9100/sub/xzpsOpfumRG6/playlist.m3u",
       "name": "playlist.m3u"
+    },
+    {
+      "url": "http://38.75.136.137:88",
+      "name": "38.75.136.137"
     },
     {
       "url": "http://47.120.41.246:8025/vip/jar/zb.php",
@@ -243,6 +251,10 @@
     {
       "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
       "name": "tvbox.xn--4kq62z5rby2qupq9ub.top"
+    },
+    {
+      "url": "http://www.88kanqiu.us/live/132842/play",
+      "name": "www.88kanqiu.us"
     },
     {
       "url": "http://www.cttv.vip/ys/json/ctys.json",
@@ -1641,6 +1653,10 @@
       "name": "playlist.m3u"
     },
     {
+      "url": "https://iptv-org.github.io",
+      "name": "iptv-org.github.io"
+    },
+    {
       "url": "https://iptv.445569.xyz",
       "name": "iptv.445569.xyz"
     },
@@ -1697,12 +1713,20 @@
       "name": "all.m3u"
     },
     {
+      "url": "https://live.zbds.top",
+      "name": "live.zbds.top"
+    },
+    {
       "url": "https://live.zbds.top/tv/iptv4.m3u",
       "name": "iptv4.m3u"
     },
     {
       "url": "https://live.zbds.top/tv/iptv4.txt",
       "name": "iptv4.txt"
+    },
+    {
+      "url": "https://live.zhi35.com",
+      "name": "live.zhi35.com"
     },
     {
       "url": "https://live.zhi35.com/iptv.m3u",
@@ -1961,6 +1985,10 @@
       "name": "FZL.json"
     },
     {
+      "url": "https://raw.githubusercontent.com/ggboomla/catpaw/refs/heads/x3/index.js.md5",
+      "name": "index.js.md5"
+    },
+    {
       "url": "https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json",
       "name": "demo.json"
     },
@@ -2063,6 +2091,10 @@
     {
       "url": "https://s1.vika.cn/space/2026/10/19/add53a99432149bc9eebd97deebf8575",
       "name": "s1.vika.cn"
+    },
+    {
+      "url": "https://status.vyxh.top",
+      "name": "status.vyxh.top"
     },
     {
       "url": "https://status.vyxh.top/tv.json",
@@ -2347,6 +2379,10 @@
     {
       "url": "https://ysp.lucky-boy.cn:9888/all.m3u",
       "name": "all.m3u"
+    },
+    {
+      "url": "https://zdgxy888.top/tvbox.json",
+      "name": "tvbox.json"
     },
     {
       "url": "https://zhongyuan689.github.io/0816iptv/pz.json",
