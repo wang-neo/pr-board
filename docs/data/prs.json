@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-29T00:00:47.274Z",
+  "capturedAt": "2026-11-30T00:00:48.378Z",
   "repo": "bosinc/katana-server",
   "windowDays": 30,
   "prs": [
@@ -3216,168 +3216,14 @@
       "labels": []
     },
     {
-      "number": 10399,
-      "title": "feat(payout): admin payout-accounts summary and positive/negative lists (KAT-12326)",
-      "author": "chengmarket",
-      "url": "https://github.com/bosinc/katana-server/pull/10399",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-10-27T18:57:05Z",
-      "mergedAt": "2026-10-30T16:32:32Z",
-      "labels": []
-    },
-    {
-      "number": 10480,
-      "title": "fix: align venue map holds and reservation validation",
+      "number": 10916,
+      "title": "feat(app-terminal): add self-service venue POS onboarding",
       "author": "wang-neo",
-      "url": "https://github.com/bosinc/katana-server/pull/10480",
-      "state": "merged",
+      "url": "https://github.com/bosinc/katana-server/pull/10916",
+      "state": "open",
       "baseBranch": "release",
-      "createdAt": "2026-10-30T12:59:08Z",
-      "mergedAt": "2026-10-30T13:07:02Z",
-      "labels": []
-    },
-    {
-      "number": 10477,
-      "title": "chore(sync): backport main → release (release→main conflicts in 7 files)",
-      "author": "github-actions[bot]",
-      "url": "https://github.com/bosinc/katana-server/pull/10477",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-10-30T11:21:18Z",
-      "mergedAt": "2026-10-30T11:40:38Z",
-      "labels": []
-    },
-    {
-      "number": 10473,
-      "title": "Fix/axs by seat 1030",
-      "author": "pengfei-wu-1mapp",
-      "url": "https://github.com/bosinc/katana-server/pull/10473",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-10-30T09:49:47Z",
-      "mergedAt": "2026-10-30T10:13:09Z",
-      "labels": []
-    },
-    {
-      "number": 10465,
-      "title": "fix(purchase-approval): scope application items and sync deleted products",
-      "author": "junetengext-a11y",
-      "url": "https://github.com/bosinc/katana-server/pull/10465",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-10-30T07:44:26Z",
-      "mergedAt": "2026-10-30T09:19:04Z",
-      "labels": []
-    },
-    {
-      "number": 10469,
-      "title": "Fix/axs by seat 1030",
-      "author": "pengfei-wu-1mapp",
-      "url": "https://github.com/bosinc/katana-server/pull/10469",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-10-30T08:35:46Z",
-      "mergedAt": "2026-10-30T08:56:27Z",
-      "labels": []
-    },
-    {
-      "number": 10463,
-      "title": "fix(sms): opt out only the channel the STOP was sent to",
-      "author": "zhiwenzhuext",
-      "url": "https://github.com/bosinc/katana-server/pull/10463",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-10-30T06:52:13Z",
-      "mergedAt": "2026-10-30T08:49:56Z",
-      "labels": []
-    },
-    {
-      "number": 10460,
-      "title": "fix(cart): release seat reserves safely and preserve reserve ownership",
-      "author": "wang-neo",
-      "url": "https://github.com/bosinc/katana-server/pull/10460",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-10-30T05:28:58Z",
-      "mergedAt": "2026-10-30T08:19:02Z",
-      "labels": []
-    },
-    {
-      "number": 10464,
-      "title": "Fix/axs by seat 1030",
-      "author": "pengfei-wu-1mapp",
-      "url": "https://github.com/bosinc/katana-server/pull/10464",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-10-30T07:07:10Z",
-      "mergedAt": "2026-10-30T07:38:48Z",
-      "labels": []
-    },
-    {
-      "number": 10462,
-      "title": "feat(forms): customize submission confirmation button label",
-      "author": "junetengext-a11y",
-      "url": "https://github.com/bosinc/katana-server/pull/10462",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-10-30T06:47:57Z",
-      "mergedAt": "2026-10-30T07:36:55Z",
-      "labels": []
-    },
-    {
-      "number": 10461,
-      "title": "feat(app-terminal): add native catalog sales metrics APIs",
-      "author": "1m-binmax",
-      "url": "https://github.com/bosinc/katana-server/pull/10461",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-10-30T06:08:46Z",
-      "mergedAt": "2026-10-30T07:22:56Z",
-      "labels": []
-    },
-    {
-      "number": 10453,
-      "title": "fix: disable partner sample pricing and preserve own Catalog purchases",
-      "author": "lory-1m",
-      "url": "https://github.com/bosinc/katana-server/pull/10453",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-10-30T01:09:16Z",
-      "mergedAt": "2026-10-30T02:57:02Z",
-      "labels": []
-    },
-    {
-      "number": 10457,
-      "title": "chore: drop dead buildChain, lower vitest typecheck baseline",
-      "author": "feng-1m",
-      "url": "https://github.com/bosinc/katana-server/pull/10457",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-10-30T02:52:11Z",
-      "mergedAt": "2026-10-30T03:00:27Z",
-      "labels": []
-    },
-    {
-      "number": 10454,
-      "title": "ci: line ceiling ratchet for src/ TypeScript files (KAT-12384)",
-      "author": "feng-1m",
-      "url": "https://github.com/bosinc/katana-server/pull/10454",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-10-30T02:06:09Z",
-      "mergedAt": "2026-10-30T02:30:42Z",
-      "labels": []
-    },
-    {
-      "number": 10455,
-      "title": "ci: fail on new unused files, exports and types in src/ (knip ratchet)",
-      "author": "feng-1m",
-      "url": "https://github.com/bosinc/katana-server/pull/10455",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-10-30T02:08:13Z",
-      "mergedAt": "2026-10-30T02:21:05Z",
+      "createdAt": "2026-11-29T05:54:41Z",
+      "mergedAt": null,
       "labels": []
     },
     {
