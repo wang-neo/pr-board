@@ -41,6 +41,10 @@
       "name": "127.0.0.1"
     },
     {
+      "url": "http://127.0.0.1:8080/",
+      "name": "127.0.0.1"
+    },
+    {
       "url": "http://140.210.14.201:666/0309.json",
       "name": "0309.json"
     },
@@ -49,8 +53,16 @@
       "name": "166.0.198.156"
     },
     {
+      "url": "http://169.254.169.254/",
+      "name": "169.254.169.254"
+    },
+    {
       "url": "http://176868.cloud/4fb8f96c8b3cc31bd0dc0ae23512a75c/bfbfc9a8ae67c6d0617ec5d120c6d2cc/4a310d51536fea1afd0fb5eb377eb630/playlist.m3u",
       "name": "playlist.m3u"
+    },
+    {
+      "url": "http://192.168.1.1/",
+      "name": "192.168.1.1"
     },
     {
       "url": "http://192.168.1.10:5005",
@@ -449,6 +461,10 @@
       "name": "445569.pages.dev"
     },
     {
+      "url": "https://6296.kstore.vip",
+      "name": "6296.kstore.vip"
+    },
+    {
       "url": "https://6800.kstore.vip",
       "name": "6800.kstore.vip"
     },
@@ -607,6 +623,10 @@
     {
       "url": "https://bright-harbor.pages.dev/v1/tvbox.json",
       "name": "tvbox.json"
+    },
+    {
+      "url": "https://cat.bady.top",
+      "name": "cat.bady.top"
     },
     {
       "url": "https://cat.shayin.cc.cd/vip/index.js.md5",
@@ -1181,6 +1201,10 @@
       "name": "jsm.json"
     },
     {
+      "url": "https://g.blfrp.cn",
+      "name": "g.blfrp.cn"
+    },
+    {
       "url": "https://g.blfrp.cn/https://raw.githubusercontent.com/cyh92/live/refs/heads/main/source/migu.m3u",
       "name": "migu.m3u"
     },
@@ -1701,6 +1725,10 @@
       "name": "jieluntan-fty.json"
     },
     {
+      "url": "https://jkunzyapi.com/api.php/provide/vod比如这个源",
+      "name": "jkunzyapi.com"
+    },
+    {
       "url": "https://jsnzkpg.de5.net/all.m3u",
       "name": "all.m3u"
     },
@@ -2009,6 +2037,10 @@
       "name": "index.js.md5"
     },
     {
+      "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json（195",
+      "name": "raw.githubusercontent.com"
+    },
+    {
       "url": "https://raw.githubusercontent.com/qirenzhidao/tvbox18/main/adult.json",
       "name": "adult.json"
     },
@@ -2129,6 +2161,10 @@
       "name": "t.me"
     },
     {
+      "url": "https://t.me/Aliyun_4K_Movies",
+      "name": "t.me"
+    },
+    {
       "url": "https://t.me/CCAVsvip",
       "name": "t.me"
     },
@@ -2191,6 +2227,10 @@
     {
       "url": "https://tv.111226.xyz/aptv/ysplive/tg@​tgzby.m3u",
       "name": "tg@​tgzby.m3u"
+    },
+    {
+      "url": "https://tv.203511.xyz",
+      "name": "tv.203511.xyz"
     },
     {
       "url": "https://tv.203511.xyz/0821.json",
@@ -2329,6 +2369,10 @@
       "name": "www.tomsguide.com"
     },
     {
+      "url": "https://www.xn--sss604efuw.cc",
+      "name": "www.xn--sss604efuw.cc"
+    },
+    {
       "url": "https://www.y456y.com/",
       "name": "www.y456y.com"
     },
@@ -2379,6 +2423,14 @@
     {
       "url": "https://ysp.lucky-boy.cn:9888/all.m3u",
       "name": "all.m3u"
+    },
+    {
+      "url": "https://zb.7778.uk",
+      "name": "zb.7778.uk"
+    },
+    {
+      "url": "https://zdgxy888.top",
+      "name": "zdgxy888.top"
     },
     {
       "url": "https://zdgxy888.top/tvbox.json",
