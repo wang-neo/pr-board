@@ -1,8 +1,107 @@
 {
-  "capturedAt": "2026-11-30T00:00:48.378Z",
+  "capturedAt": "2026-12-01T00:00:47.219Z",
   "repo": "bosinc/katana-server",
   "windowDays": 30,
   "prs": [
+    {
+      "number": 10870,
+      "title": "feat(user): absorb a person row on verify; order login proves the order key (guest identity v2, KAT-12546)",
+      "author": "feng-1m",
+      "url": "https://github.com/bosinc/katana-server/pull/10870",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-11-25T15:39:06Z",
+      "mergedAt": "2026-11-30T11:07:59Z",
+      "labels": []
+    },
+    {
+      "number": 10918,
+      "title": "Fix: reset merchant sender email when custom sender is disabled",
+      "author": "zhiwenzhuext",
+      "url": "https://github.com/bosinc/katana-server/pull/10918",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-11-30T04:04:28Z",
+      "mergedAt": "2026-11-30T10:58:39Z",
+      "labels": []
+    },
+    {
+      "number": 10919,
+      "title": "fix(checkout): guard ticket hold expiry at payment boundaries",
+      "author": "pengfei-wu-1mapp",
+      "url": "https://github.com/bosinc/katana-server/pull/10919",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-11-30T05:54:27Z",
+      "mergedAt": "2026-11-30T10:17:10Z",
+      "labels": []
+    },
+    {
+      "number": 10915,
+      "title": "fix(venue-unit): mark AXS/TDC external occupancy as sold off Pear",
+      "author": "pengfei-wu-1mapp",
+      "url": "https://github.com/bosinc/katana-server/pull/10915",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-11-28T16:25:12Z",
+      "mergedAt": "2026-11-30T10:13:48Z",
+      "labels": []
+    },
+    {
+      "number": 10925,
+      "title": "Revert \"feat(posts): co-seller post auto-sync from parent post (KAT-12549)\"",
+      "author": "wenbinmaext-create",
+      "url": "https://github.com/bosinc/katana-server/pull/10925",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-11-30T09:12:10Z",
+      "mergedAt": "2026-11-30T09:38:57Z",
+      "labels": []
+    },
+    {
+      "number": 10846,
+      "title": "feat(posts): co-seller post auto-sync from parent post (KAT-12549)",
+      "author": "wenbinmaext-create",
+      "url": "https://github.com/bosinc/katana-server/pull/10846",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-11-25T03:56:04Z",
+      "mergedAt": "2026-11-30T07:54:12Z",
+      "labels": []
+    },
+    {
+      "number": 10887,
+      "title": "feat(email): add admin batch email sending and results",
+      "author": "zhiwenzhuext",
+      "url": "https://github.com/bosinc/katana-server/pull/10887",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-11-26T09:53:58Z",
+      "mergedAt": "2026-11-30T07:34:18Z",
+      "labels": []
+    },
+    {
+      "number": 10920,
+      "title": "Main",
+      "author": "Elin-Li-hub",
+      "url": "https://github.com/bosinc/katana-server/pull/10920",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-11-30T06:06:49Z",
+      "mergedAt": "2026-11-30T06:30:05Z",
+      "labels": []
+    },
+    {
+      "number": 10917,
+      "title": "feat: default fee",
+      "author": "Elin-Li-hub",
+      "url": "https://github.com/bosinc/katana-server/pull/10917",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-11-30T01:54:40Z",
+      "mergedAt": "2026-11-30T02:47:57Z",
+      "labels": []
+    },
     {
       "number": 10857,
       "title": "feat(auth): a login takes over the person row of the contact it proved (dark, KAT-12546)",
@@ -3194,25 +3293,80 @@
       "labels": []
     },
     {
-      "number": 10252,
-      "title": "feat(posts): add self-contained v2 read views (KAT-11986)",
-      "author": "junetengext-a11y",
-      "url": "https://github.com/bosinc/katana-server/pull/10252",
-      "state": "merged",
+      "number": 10930,
+      "title": "fix(venue-map): protect sold seats and publish inventory atomically",
+      "author": "pengfei-wu-1mapp",
+      "url": "https://github.com/bosinc/katana-server/pull/10930",
+      "state": "open",
       "baseBranch": "release",
-      "createdAt": "2026-10-20T08:39:39Z",
-      "mergedAt": "2026-10-31T17:46:42Z",
+      "createdAt": "2026-11-30T20:07:29Z",
+      "mergedAt": null,
       "labels": []
     },
     {
-      "number": 10261,
-      "title": "feat(isr): wire durable invalidation and build prerendering (KAT-11881)",
-      "author": "junetengext-a11y",
-      "url": "https://github.com/bosinc/katana-server/pull/10261",
-      "state": "merged",
+      "number": 10929,
+      "title": "feat(purchase-approval): unowned operator approvals with a first-owner claim, behind enableUnownedOperatorApprovals (off) (KAT-12546)",
+      "author": "feng-1m",
+      "url": "https://github.com/bosinc/katana-server/pull/10929",
+      "state": "open",
       "baseBranch": "release",
-      "createdAt": "2026-10-21T01:15:23Z",
-      "mergedAt": "2026-10-31T17:20:33Z",
+      "createdAt": "2026-11-30T12:08:37Z",
+      "mergedAt": null,
+      "labels": []
+    },
+    {
+      "number": 10928,
+      "title": "feat(KAT-12549): sync co-seller posts from parent by default",
+      "author": "wenbinmaext-create",
+      "url": "https://github.com/bosinc/katana-server/pull/10928",
+      "state": "open",
+      "baseBranch": "release",
+      "createdAt": "2026-11-30T11:03:44Z",
+      "mergedAt": null,
+      "labels": []
+    },
+    {
+      "number": 10926,
+      "title": "feat(sales): record venue vendor profiles after purchase (KAT-12570)",
+      "author": "liuao-123456",
+      "url": "https://github.com/bosinc/katana-server/pull/10926",
+      "state": "open",
+      "baseBranch": "release",
+      "createdAt": "2026-11-30T09:48:55Z",
+      "mergedAt": null,
+      "labels": []
+    },
+    {
+      "number": 10924,
+      "title": "feat:venue-app-promotions",
+      "author": "liuleei",
+      "url": "https://github.com/bosinc/katana-server/pull/10924",
+      "state": "open",
+      "baseBranch": "release",
+      "createdAt": "2026-11-30T09:05:10Z",
+      "mergedAt": null,
+      "labels": []
+    },
+    {
+      "number": 10922,
+      "title": "feat(app-terminal): unify diagnostics and preserve crash account attribution",
+      "author": "1m-binmax",
+      "url": "https://github.com/bosinc/katana-server/pull/10922",
+      "state": "open",
+      "baseBranch": "release",
+      "createdAt": "2026-11-30T06:49:58Z",
+      "mergedAt": null,
+      "labels": []
+    },
+    {
+      "number": 10921,
+      "title": "Feat/merch rebate config",
+      "author": "Elin-Li-hub",
+      "url": "https://github.com/bosinc/katana-server/pull/10921",
+      "state": "open",
+      "baseBranch": "release",
+      "createdAt": "2026-11-30T06:30:29Z",
+      "mergedAt": null,
       "labels": []
     },
     {
@@ -3227,17 +3381,6 @@
       "labels": []
     },
     {
-      "number": 10915,
-      "title": "fix(venue-unit): mark AXS/TDC external occupancy as sold off Pear",
-      "author": "pengfei-wu-1mapp",
-      "url": "https://github.com/bosinc/katana-server/pull/10915",
-      "state": "open",
-      "baseBranch": "release",
-      "createdAt": "2026-11-28T16:25:12Z",
-      "mergedAt": null,
-      "labels": []
-    },
-    {
       "number": 10895,
       "title": "feat(event-post): event post console API (KAT-12513)",
       "author": "wenbinmaext-create",
@@ -3245,17 +3388,6 @@
       "state": "open",
       "baseBranch": "release",
       "createdAt": "2026-11-27T02:29:00Z",
-      "mergedAt": null,
-      "labels": []
-    },
-    {
-      "number": 10887,
-      "title": "feat(email): add admin batch email sending and results",
-      "author": "zhiwenzhuext",
-      "url": "https://github.com/bosinc/katana-server/pull/10887",
-      "state": "open",
-      "baseBranch": "release",
-      "createdAt": "2026-11-26T09:53:58Z",
       "mergedAt": null,
       "labels": []
     },
@@ -3293,17 +3425,6 @@
       "labels": []
     },
     {
-      "number": 10870,
-      "title": "feat(user): absorb a person row on verify; order login proves the order key (guest identity v2, KAT-12546)",
-      "author": "feng-1m",
-      "url": "https://github.com/bosinc/katana-server/pull/10870",
-      "state": "open",
-      "baseBranch": "release",
-      "createdAt": "2026-11-25T15:39:06Z",
-      "mergedAt": null,
-      "labels": []
-    },
-    {
       "number": 10855,
       "title": "feat(orders): one-per-customer coupons also count the order key (KAT-12546)",
       "author": "feng-1m",
@@ -3322,17 +3443,6 @@
       "state": "open",
       "baseBranch": "release",
       "createdAt": "2026-11-25T04:32:11Z",
-      "mergedAt": null,
-      "labels": []
-    },
-    {
-      "number": 10846,
-      "title": "feat(posts): co-seller post auto-sync from parent post (KAT-12549)",
-      "author": "wenbinmaext-create",
-      "url": "https://github.com/bosinc/katana-server/pull/10846",
-      "state": "open",
-      "baseBranch": "release",
-      "createdAt": "2026-11-25T03:56:04Z",
       "mergedAt": null,
       "labels": []
     },
