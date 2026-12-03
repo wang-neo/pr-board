@@ -125,6 +125,10 @@
       "name": "all.m3u"
     },
     {
+      "url": "http://192.168.6.66:1905",
+      "name": "192.168.6.66"
+    },
+    {
       "url": "http://192.168.8.10:8767",
       "name": "192.168.8.10"
     },
@@ -163,6 +167,10 @@
     {
       "url": "http://47.120.41.246:8025/vip/jar/zb.php",
       "name": "zb.php"
+    },
+    {
+      "url": "http://47.96.82.41:5188",
+      "name": "47.96.82.41"
     },
     {
       "url": "http://47.96.82.41:5188/rose/18/xgg.json",
@@ -271,6 +279,10 @@
     {
       "url": "http://www.cttv.vip/ys/json/ctys.json",
       "name": "ctys.json"
+    },
+    {
+      "url": "http://www.passwdwork.us.ci",
+      "name": "www.passwdwork.us.ci"
     },
     {
       "url": "http://www.xn--nsr30b.cc",
@@ -403,6 +415,14 @@
     {
       "url": "https://0.wudaozhe.net/tvbox/%E8%82%A5%E7%8C%AB.json",
       "name": "肥猫.json"
+    },
+    {
+      "url": "https://0.wudaozhe.net/tvbox/%E9%A5%AD%E5%A4%AA%E7%A1%AC.json",
+      "name": "饭太硬.json"
+    },
+    {
+      "url": "https://1.wudaozhe.net/tvbox/%E7%8E%8B%E4%BA%8C%E5%B0%8F.json",
+      "name": "王二小.json"
     },
     {
       "url": "https://1.wudaozhe.net/tvbox/%E9%A5%AD%E5%A4%AA%E7%A1%AC.json",
@@ -713,6 +733,10 @@
       "name": "datatracker.ietf.org"
     },
     {
+      "url": "https://developer.apple.com/contact/request/networking-multicast",
+      "name": "developer.apple.com"
+    },
+    {
       "url": "https://developer.apple.com/documentation/carplay/requesting-carplay-entitlements",
       "name": "developer.apple.com"
     },
@@ -747,6 +771,10 @@
     {
       "url": "https://dy.2025225.xyz",
       "name": "dy.2025225.xyz"
+    },
+    {
+      "url": "https://eastscreen.tv",
+      "name": "eastscreen.tv"
     },
     {
       "url": "https://eastscreen.tv/iptvlist.php?token=***",
@@ -1211,6 +1239,10 @@
     {
       "url": "https://gcore.jsdelivr.net/gh/gaotianliuyun/gao@​master/js.json",
       "name": "js.json"
+    },
+    {
+      "url": "https://gh-proxy.cc",
+      "name": "gh-proxy.cc"
     },
     {
       "url": "https://gh-proxy.com",
@@ -2169,11 +2201,19 @@
       "name": "t.me"
     },
     {
+      "url": "https://t.me/aishowcn",
+      "name": "t.me"
+    },
+    {
       "url": "https://t.me/btzhi",
       "name": "t.me"
     },
     {
       "url": "https://t.me/ccAVcn",
+      "name": "t.me"
+    },
+    {
+      "url": "https://t.me/dianzinvyou9919",
       "name": "t.me"
     },
     {
@@ -2301,6 +2341,10 @@
       "name": "ve60f9lepyonq.space.mcode.cn"
     },
     {
+      "url": "https://w.junce.dpdns.org",
+      "name": "w.junce.dpdns.org"
+    },
+    {
       "url": "https://wget.la/https://github.com/Kimentanm/aptv/raw/master/m3u/iptv.m3u",
       "name": "iptv.m3u"
     },
@@ -2397,6 +2441,10 @@
       "name": "xn--cnq85d.52011.top"
     },
     {
+      "url": "https://xn--i8sz35d1yr.top",
+      "name": "xn--i8sz35d1yr.top"
+    },
+    {
       "url": "https://xy.lucky-boy.cn:9889/tvbox/my_ext_jar.json",
       "name": "my_ext_jar.json"
     },
@@ -2407,6 +2455,10 @@
     {
       "url": "https://yc.wya6.cn/wykj.php",
       "name": "wykj.php"
+    },
+    {
+      "url": "https://yingxia.getmegaportal.com",
+      "name": "yingxia.getmegaportal.com"
     },
     {
       "url": "https://yingxia.getmegaportal.com/#install-ios",
