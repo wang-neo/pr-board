@@ -85,6 +85,14 @@
       "name": "playlist.m3u"
     },
     {
+      "url": "http://192.168.222.200:7010",
+      "name": "192.168.222.200"
+    },
+    {
+      "url": "http://192.168.222.200:7013",
+      "name": "192.168.222.200"
+    },
+    {
       "url": "http://192.168.31.253:5678",
       "name": "192.168.31.253"
     },
@@ -781,6 +789,10 @@
       "name": "iptvlist.php"
     },
     {
+      "url": "https://evilbilibili.com/x/v2/dm/web/seg.so?type=1&oid=任意数字",
+      "name": "seg.so"
+    },
+    {
       "url": "https://example.com/iptv.m3u",
       "name": "iptv.m3u"
     },
@@ -791,6 +803,10 @@
     {
       "url": "https://fastly.jsdelivr.net",
       "name": "fastly.jsdelivr.net"
+    },
+    {
+      "url": "https://fastly.jsdelivr.net/gh/CineYore/tvbox@​main/api.json",
+      "name": "api.json"
     },
     {
       "url": "https://fastly.jsdelivr.net/gh/cxelva/xpg@​main/cxelva.json",
@@ -1677,6 +1693,10 @@
       "name": "github.com"
     },
     {
+      "url": "https://github.com/user-attachments/files/35780808/default.txt",
+      "name": "default.txt"
+    },
+    {
       "url": "https://github.com/yaolin-dev/OKVideoMac",
       "name": "github.com"
     },
@@ -1745,6 +1765,10 @@
       "name": "195.htm"
     },
     {
+      "url": "https://itv.aptv.app/china-iptv/hljdx.m3u",
+      "name": "hljdx.m3u"
+    },
+    {
       "url": "https://jihulab.com",
       "name": "jihulab.com"
     },
@@ -1761,8 +1785,16 @@
       "name": "jkunzyapi.com"
     },
     {
+      "url": "https://jsnzkpg.de5.net",
+      "name": "jsnzkpg.de5.net"
+    },
+    {
       "url": "https://jsnzkpg.de5.net/all.m3u",
       "name": "all.m3u"
+    },
+    {
+      "url": "https://jx.777jiexi.com/player/?url=",
+      "name": "jx.777jiexi.com"
     },
     {
       "url": "https://live.catvod.com/playlist.m3u?tk=55a84481a45adf6c658c5840c7617618",
@@ -1791,6 +1823,10 @@
     {
       "url": "https://live.zhi35.com/iptv.m3u",
       "name": "iptv.m3u"
+    },
+    {
+      "url": "https://logvar.hhht.cc.cd/87654321搜索到的“喜人奇妙夜",
+      "name": "logvar.hhht.cc.cd"
     },
     {
       "url": "https://m.douban.com/movie/",
@@ -1871,6 +1907,10 @@
     {
       "url": "https://ob.lb376.vip/api/subscription/2035872536473899008/tvbox2?token=***",
       "name": "ob.lb376.vip"
+    },
+    {
+      "url": "https://pan.baidu.com/s/108tGFs1_Sy6S82mD0XJCbQ?pwd=4tPW",
+      "name": "pan.baidu.com"
     },
     {
       "url": "https://pan.baidu.com/s/165w0gNeMIps5l5QTlp_WNQ?pwd=3hny",
@@ -2073,6 +2113,14 @@
       "name": "raw.githubusercontent.com"
     },
     {
+      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/index.js.md5",
+      "name": "index.js.md5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/wulii.json",
+      "name": "wulii.json"
+    },
+    {
       "url": "https://raw.githubusercontent.com/qirenzhidao/tvbox18/main/adult.json",
       "name": "adult.json"
     },
@@ -2131,6 +2179,14 @@
     {
       "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
       "name": "XC.json"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/zxxlxj/rex-m/main/xijing-club/pppboom-adult.json",
+      "name": "pppboom-adult.json"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/zxxlxj/rex-…",
+      "name": "raw.githubusercontent.com"
     },
     {
       "url": "https://raw.liucn.cc",
@@ -2385,6 +2441,10 @@
       "name": "www.iyouhun.com"
     },
     {
+      "url": "https://www.keleshare.cn",
+      "name": "www.keleshare.cn"
+    },
+    {
       "url": "https://www.python.org/downloads/ios/",
       "name": "www.python.org"
     },
@@ -2417,12 +2477,16 @@
       "name": "www.xn--sss604efuw.cc"
     },
     {
-      "url": "https://www.y456y.com/",
+      "url": "https://www.y456y.com",
       "name": "www.y456y.com"
     },
     {
       "url": "https://www.yingm.cc/dm/dm.json",
       "name": "dm.json"
+    },
+    {
+      "url": "https://x/",
+      "name": "x"
     },
     {
       "url": "https://xiaosage.361123.xyz",
@@ -2475,6 +2539,10 @@
     {
       "url": "https://ysp.lucky-boy.cn:9888/all.m3u",
       "name": "all.m3u"
+    },
+    {
+      "url": "https://yxext.netlify.app/",
+      "name": "yxext.netlify.app"
     },
     {
       "url": "https://zb.7778.uk",
