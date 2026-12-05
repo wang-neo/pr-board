@@ -5,6 +5,10 @@
       "name": "my_ext_jar.json"
     },
     {
+      "url": "http://119.29.74.55:2200",
+      "name": "119.29.74.55"
+    },
+    {
       "url": "http://121.40.174.45:666/smdy?token=***",
       "name": "121.40.174.45"
     },
@@ -45,8 +49,20 @@
       "name": "127.0.0.1"
     },
     {
+      "url": "http://127.0.0.1:9988/health",
+      "name": "127.0.0.1"
+    },
+    {
+      "url": "http://140.210.14.201:666",
+      "name": "140.210.14.201"
+    },
+    {
       "url": "http://140.210.14.201:666/0309.json",
       "name": "0309.json"
+    },
+    {
+      "url": "http://150.158.52.248",
+      "name": "150.158.52.248"
     },
     {
       "url": "http://166.0.198.156:5099",
@@ -133,6 +149,10 @@
       "name": "all.m3u"
     },
     {
+      "url": "http://192.168.50.2:7023",
+      "name": "192.168.50.2"
+    },
+    {
       "url": "http://192.168.6.66:1905",
       "name": "192.168.6.66"
     },
@@ -159,6 +179,10 @@
     {
       "url": "http://192.168.8.1:",
       "name": "192.168.8.1"
+    },
+    {
+      "url": "http://192.168.x.x:9988/health",
+      "name": "192.168.x.x"
     },
     {
       "url": "http://20250508.xyz/link/abc.json",
@@ -269,6 +293,18 @@
       "name": "nm.4688888.xyz"
     },
     {
+      "url": "http://ott.fj.chinamobile.com/PLTV/88888888/224/3221225829/index.m3u8这个直播…",
+      "name": "ott.fj.chinamobile.com"
+    },
+    {
+      "url": "http://ott.fj.chinamobile.com/PLTV/88888888/224/3221225829/index.m3u8这个直播源在aptv支持回看",
+      "name": "ott.fj.chinamobile.com"
+    },
+    {
+      "url": "http://tv.999888987.xyz",
+      "name": "tv.999888987.xyz"
+    },
+    {
       "url": "http://tv.nxog.top/m",
       "name": "tv.nxog.top"
     },
@@ -281,8 +317,20 @@
       "name": "tvbox.xn--4kq62z5rby2qupq9ub.top"
     },
     {
+      "url": "http://tvv.tw",
+      "name": "tvv.tw"
+    },
+    {
+      "url": "http://www.52top.com.cn:678",
+      "name": "www.52top.com.cn"
+    },
+    {
       "url": "http://www.88kanqiu.us/live/132842/play",
       "name": "www.88kanqiu.us"
+    },
+    {
+      "url": "http://www.cdnas.asia:40090",
+      "name": "www.cdnas.asia"
     },
     {
       "url": "http://www.cttv.vip/ys/json/ctys.json",
@@ -379,6 +427,10 @@
     {
       "url": "http://xn--z7x900a.net/tv",
       "name": "xn--z7x900a.net"
+    },
+    {
+      "url": "http://yydsok.com",
+      "name": "yydsok.com"
     },
     {
       "url": "http://zhouyu713.gicp.net:53666/api/tvbox/config?format=json",
@@ -519,6 +571,10 @@
     {
       "url": "https://8815.kstore.vip/tvbox/wmz",
       "name": "8815.kstore.vip"
+    },
+    {
+      "url": "https://8960.kstore.space",
+      "name": "8960.kstore.space"
     },
     {
       "url": "https://9280.kstore.space",
@@ -691,6 +747,10 @@
     {
       "url": "https://cdn.jsdmirror.com/gh/25175/tvyuan@​master/tvbox_full.json",
       "name": "tvbox_full.json"
+    },
+    {
+      "url": "https://cdn.qd.je",
+      "name": "cdn.qd.je"
     },
     {
       "url": "https://cdn.qd.je/live.m3u",
@@ -1513,6 +1573,10 @@
       "name": "github.com"
     },
     {
+      "url": "https://github.com/LittleSurvival/copymanga-copy20",
+      "name": "github.com"
+    },
+    {
       "url": "https://github.com/LucasLu-97",
       "name": "github.com"
     },
@@ -1769,6 +1833,14 @@
       "name": "hljdx.m3u"
     },
     {
+      "url": "https://jable.tv/videos/dass-848/",
+      "name": "jable.tv"
+    },
+    {
+      "url": "https://jable.tv/videos/mida-776/",
+      "name": "jable.tv"
+    },
+    {
       "url": "https://jihulab.com",
       "name": "jihulab.com"
     },
@@ -1799,6 +1871,10 @@
     {
       "url": "https://live.catvod.com/playlist.m3u?tk=55a84481a45adf6c658c5840c7617618",
       "name": "playlist.m3u"
+    },
+    {
+      "url": "https://live.hacks.tools",
+      "name": "live.hacks.tools"
     },
     {
       "url": "https://live.my996.de5.net/all.m3u",
@@ -1941,6 +2017,10 @@
       "name": "pan.quark.cn"
     },
     {
+      "url": "https://pan.quark.cn/s/c8565f299d61",
+      "name": "pan.quark.cn"
+    },
+    {
       "url": "https://pan.quark.cn/s/cbbb8c3f0bbb",
       "name": "pan.quark.cn"
     },
@@ -1951,6 +2031,10 @@
     {
       "url": "https://pan.quark.cn/s/fef797ab6687",
       "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.xunlei.com/s/VP7zZhwczu2J23sd6JDW2uf_A1?pwd=mq59",
+      "name": "pan.xunlei.com"
     },
     {
       "url": "https://paste.c-net.org/MinersExhibits",
@@ -2307,6 +2391,10 @@
     {
       "url": "https://t.me/zaihuapd",
       "name": "t.me"
+    },
+    {
+      "url": "https://testflight.apple.com/join/T8EZD5uD",
+      "name": "testflight.apple.com"
     },
     {
       "url": "https://tfapp.cn/subscriptions/dianshijia.m3u在手机端m3uhub上确认可用",
