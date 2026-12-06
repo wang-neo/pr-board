@@ -429,6 +429,10 @@
       "name": "xn--z7x900a.net"
     },
     {
+      "url": "http://xtbecdiken76214.duckdns.org:8080",
+      "name": "xtbecdiken76214.duckdns.org"
+    },
+    {
       "url": "http://yydsok.com",
       "name": "yydsok.com"
     },
@@ -479,6 +483,10 @@
     {
       "url": "https://0.wudaozhe.net/tvbox/%E9%A5%AD%E5%A4%AA%E7%A1%AC.json",
       "name": "饭太硬.json"
+    },
+    {
+      "url": "https://1.wudaozhe.net",
+      "name": "1.wudaozhe.net"
     },
     {
       "url": "https://1.wudaozhe.net/tvbox/%E7%8E%8B%E4%BA%8C%E5%B0%8F.json",
@@ -743,6 +751,10 @@
     {
       "url": "https://cdn.jsdelivr.net/gh/zxsla/pyjuhe@​main/tvbox.json",
       "name": "tvbox.json"
+    },
+    {
+      "url": "https://cdn.jsdmirror.com",
+      "name": "cdn.jsdmirror.com"
     },
     {
       "url": "https://cdn.jsdmirror.com/gh/25175/tvyuan@​master/tvbox_full.json",
@@ -1769,6 +1781,10 @@
       "name": "Yingxia-1.8.6-iOS16-beta.1.ipa"
     },
     {
+      "url": "https://guovin.github.io",
+      "name": "guovin.github.io"
+    },
+    {
       "url": "https://guovin.github.io/iptv-api/result.m3u",
       "name": "result.m3u"
     },
@@ -1867,6 +1883,10 @@
     {
       "url": "https://jx.777jiexi.com/player/?url=",
       "name": "jx.777jiexi.com"
+    },
+    {
+      "url": "https://kex.ccwu.cc",
+      "name": "kex.ccwu.cc"
     },
     {
       "url": "https://live.catvod.com/playlist.m3u?tk=55a84481a45adf6c658c5840c7617618",
@@ -1985,6 +2005,10 @@
       "name": "ob.lb376.vip"
     },
     {
+      "url": "https://pan.baidu.com/s/1-Iz9SYH-MvcF_LJgQMLhSg?pwd=ffy9",
+      "name": "pan.baidu.com"
+    },
+    {
       "url": "https://pan.baidu.com/s/108tGFs1_Sy6S82mD0XJCbQ?pwd=4tPW",
       "name": "pan.baidu.com"
     },
@@ -2087,6 +2111,10 @@
     {
       "url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/index.js.md5",
       "name": "index.js.md5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/in…",
+      "name": "raw.githubusercontent.com"
     },
     {
       "url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.js.md5",
@@ -2369,6 +2397,10 @@
       "name": "t.me"
     },
     {
+      "url": "https://t.me/laowang_tv_push_bot",
+      "name": "t.me"
+    },
+    {
       "url": "https://t.me/lihaibili",
       "name": "t.me"
     },
@@ -2597,6 +2629,10 @@
       "name": "xn--i8sz35d1yr.top"
     },
     {
+      "url": "https://xy.lucky-boy.cn:9889",
+      "name": "xy.lucky-boy.cn"
+    },
+    {
       "url": "https://xy.lucky-boy.cn:9889/tvbox/my_ext_jar.json",
       "name": "my_ext_jar.json"
     },
@@ -2623,6 +2659,10 @@
     {
       "url": "https://yingxia.getmegaportal.com/altstore.json",
       "name": "altstore.json"
+    },
+    {
+      "url": "https://ysp.lucky-boy.cn:9888",
+      "name": "ysp.lucky-boy.cn"
     },
     {
       "url": "https://ysp.lucky-boy.cn:9888/all.m3u",
