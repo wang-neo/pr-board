@@ -29,6 +29,10 @@
       "name": "124.223.214.31"
     },
     {
+      "url": "http://124.71.19.220",
+      "name": "124.71.19.220"
+    },
+    {
       "url": "http://124.71.19.220/c/1",
       "name": "124.71.19.220"
     },
@@ -38,6 +42,10 @@
     },
     {
       "url": "http://127.0.0.1",
+      "name": "127.0.0.1"
+    },
+    {
+      "url": "http://127.0.0.1:19979/chunk?",
       "name": "127.0.0.1"
     },
     {
@@ -281,6 +289,10 @@
       "name": "config.json"
     },
     {
+      "url": "http://lg.cmvip.cn",
+      "name": "lg.cmvip.cn"
+    },
+    {
       "url": "http://nas:8096",
       "name": "nas"
     },
@@ -455,6 +467,10 @@
     {
       "url": "https://0.12yue.de5.net/5/x4pro.json",
       "name": "x4pro.json"
+    },
+    {
+      "url": "https://0.wdzb.eu.cc",
+      "name": "0.wdzb.eu.cc"
     },
     {
       "url": "https://0.wdzb.eu.cc/tvbox/%E6%B5%B7%E9%87%8F%E9%87%87%E9%9B%86%E8%81%9A%E5%90%88%E6%8E%A5%E5%8F%A3.json",
@@ -693,6 +709,10 @@
       "name": "apps.apple.com"
     },
     {
+      "url": "https://bili2233.cn/qgx6qTi",
+      "name": "bili2233.cn"
+    },
+    {
       "url": "https://bit.ly",
       "name": "bit.ly"
     },
@@ -811,6 +831,14 @@
     {
       "url": "https://datatracker.ietf.org/doc/html/rfc8216#section-3.5",
       "name": "datatracker.ietf.org"
+    },
+    {
+      "url": "https://dav.jianguoyun.com/dav/",
+      "name": "dav.jianguoyun.com"
+    },
+    {
+      "url": "https://dav.jianguoyun.com/dav/yinxia/",
+      "name": "dav.jianguoyun.com"
     },
     {
       "url": "https://developer.apple.com/contact/request/networking-multicast",
@@ -1557,6 +1585,14 @@
       "name": "tvbox.json"
     },
     {
+      "url": "https://github.com/CharlesPikachu/musicdl",
+      "name": "github.com"
+    },
+    {
+      "url": "https://github.com/CharlesPikac…",
+      "name": "github.com"
+    },
+    {
       "url": "https://github.com/Dapan9/CatPawOpen",
       "name": "github.com"
     },
@@ -1619,6 +1655,10 @@
     {
       "url": "https://github.com/guihuayufeiguohai",
       "name": "github.com"
+    },
+    {
+      "url": "https://github.com/hjdhnx/dr_py/raw/main/libs/drpy2.min.js",
+      "name": "drpy2.min.js"
     },
     {
       "url": "https://github.com/huangxd-/danmu_api",
@@ -1771,6 +1811,10 @@
     {
       "url": "https://github.com/user-attachments/files/35780808/default.txt",
       "name": "default.txt"
+    },
+    {
+      "url": "https://github.com/user-attachments/files/35957395/2.xml",
+      "name": "2.xml"
     },
     {
       "url": "https://github.com/yaolin-dev/OKVideoMac",
@@ -2545,6 +2589,10 @@
       "name": "www.bilibili.com"
     },
     {
+      "url": "https://www.example.com",
+      "name": "www.example.com"
+    },
+    {
       "url": "https://www.icloud.com/shortcuts/53af869151984337a21762dd7a3f8b8d",
       "name": "www.icloud.com"
     },
@@ -2629,6 +2677,10 @@
       "name": "xn--i8sz35d1yr.top"
     },
     {
+      "url": "https://xtbecdiken76214.duckdns.org",
+      "name": "xtbecdiken76214.duckdns.org"
+    },
+    {
       "url": "https://xy.lucky-boy.cn:9889",
       "name": "xy.lucky-boy.cn"
     },
@@ -2645,6 +2697,14 @@
       "name": "wykj.php"
     },
     {
+      "url": "https://yingxia-sources.getmegaportal.com",
+      "name": "yingxia-sources.getmegaportal.com"
+    },
+    {
+      "url": "https://yingxia-tmdb-donkechen03s-projects.vercel.app",
+      "name": "yingxia-tmdb-donkechen03s-projects.vercel.app"
+    },
+    {
       "url": "https://yingxia.getmegaportal.com",
       "name": "yingxia.getmegaportal.com"
     },
@@ -2654,6 +2714,10 @@
     },
     {
       "url": "https://yingxia.getmegaportal.com/#install-tv",
+      "name": "yingxia.getmegaportal.com"
+    },
+    {
+      "url": "https://yingxia.getmegaportal.com/#pro",
       "name": "yingxia.getmegaportal.com"
     },
     {
