@@ -1881,6 +1881,10 @@
       "name": "live.m3u"
     },
     {
+      "url": "https://iptv.catvod.com",
+      "name": "iptv.catvod.com"
+    },
+    {
       "url": "https://iptv.local",
       "name": "iptv.local"
     },
@@ -2417,6 +2421,10 @@
       "name": "sub.lytvs.top"
     },
     {
+      "url": "https://sub.ottiptv.cc/huyayqk.m3u",
+      "name": "huyayqk.m3u"
+    },
+    {
       "url": "https://szyyds.cn",
       "name": "szyyds.cn"
     },
@@ -2742,6 +2750,10 @@
     },
     {
       "url": "https://yingxia.getmegaportal.com/#pro",
+      "name": "yingxia.getmegaportal.com"
+    },
+    {
+      "url": "https://yingxia.getmegaportal.com/#pro（爱发电",
       "name": "yingxia.getmegaportal.com"
     },
     {
