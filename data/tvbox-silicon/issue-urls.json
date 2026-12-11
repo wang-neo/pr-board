@@ -57,6 +57,10 @@
       "name": "127.0.0.1"
     },
     {
+      "url": "http://127.0.0.1:9321",
+      "name": "127.0.0.1"
+    },
+    {
       "url": "http://127.0.0.1:9988/health",
       "name": "127.0.0.1"
     },
@@ -83,6 +87,10 @@
     {
       "url": "http://176868.cloud/4fb8f96c8b3cc31bd0dc0ae23512a75c/bfbfc9a8ae67c6d0617ec5d120c6d2cc/4a310d51536fea1afd0fb5eb377eb630/playlist.m3u",
       "name": "playlist.m3u"
+    },
+    {
+      "url": "http://192.168.0.145:8088",
+      "name": "192.168.0.145"
     },
     {
       "url": "http://192.168.1.1/",
@@ -193,6 +201,10 @@
       "name": "192.168.x.x"
     },
     {
+      "url": "http://202414.xyz:50003",
+      "name": "202414.xyz"
+    },
+    {
       "url": "http://20250508.xyz/link/abc.json",
       "name": "abc.json"
     },
@@ -203,6 +215,10 @@
     {
       "url": "http://38.75.136.137:88",
       "name": "38.75.136.137"
+    },
+    {
+      "url": "http://39.103.61.252:1230",
+      "name": "39.103.61.252"
     },
     {
       "url": "http://47.120.41.246:8025/vip/jar/zb.php",
@@ -319,6 +335,10 @@
     {
       "url": "http://ott.fj.chinamobile.com/PLTV/88888888/224/3221225829/index.m3u8这个直播源在aptv支持回看",
       "name": "ott.fj.chinamobile.com"
+    },
+    {
+      "url": "http://php.946985.filegear-sg.me",
+      "name": "php.946985.filegear-sg.me"
     },
     {
       "url": "http://szyyds.cn",
@@ -901,6 +921,10 @@
       "name": "Yingxia-1.7.3-ios17-test-b39208e.ipa"
     },
     {
+      "url": "https://ds65.tv1288.xyz",
+      "name": "ds65.tv1288.xyz"
+    },
+    {
       "url": "https://dy.2025225.xyz",
       "name": "dy.2025225.xyz"
     },
@@ -1047,6 +1071,10 @@
     {
       "url": "https://files.yingxia.invalid/%E6%90%9C%E5%89%A7Ai.py",
       "name": "搜剧Ai.py"
+    },
+    {
+      "url": "https://files.yingxia.invalid/%E6%98%A0%E5%8C%A3_%E9%BB%91%E6%A1%83%E7%9F%AD%E5%89%A7.js",
+      "name": "映匣_黑桃短剧.js"
     },
     {
       "url": "https://files.yingxia.invalid/%E6%9E%AB%E5%8F%B64K(1).py",
@@ -2453,6 +2481,14 @@
       "name": "tv.json"
     },
     {
+      "url": "https://streambridge-studio-markers.vercel.app/badges-noframe.json无法访问",
+      "name": "streambridge-studio-markers.vercel.app"
+    },
+    {
+      "url": "https://su.ayang.nyc.mn",
+      "name": "su.ayang.nyc.mn"
+    },
+    {
       "url": "https://su.ayang.nyc.mn/raw.githubusercontent.com/Yswag/xptv-extensions/refs/heads/jstv/index.js.md5",
       "name": "index.js.md5"
     },
@@ -2811,6 +2847,10 @@
     {
       "url": "https://yingxia.getmegaportal.com/altstore.json",
       "name": "altstore.json"
+    },
+    {
+      "url": "https://ys.banye.tech:17777",
+      "name": "ys.banye.tech"
     },
     {
       "url": "https://ysp.lucky-boy.cn:9888",
