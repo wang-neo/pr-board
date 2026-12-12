@@ -41,6 +41,10 @@
       "name": "124.71.19.220"
     },
     {
+      "url": "http://124.71.19.220这个源里有直播源",
+      "name": "124.71.19.xn--220-l68d524hs7cn7qca444q020d5qe"
+    },
+    {
       "url": "http://127.0.0.1",
       "name": "127.0.0.1"
     },
@@ -281,12 +285,20 @@
       "name": "fish.y456y.com"
     },
     {
+      "url": "http://fty.333232.xyz",
+      "name": "fty.333232.xyz"
+    },
+    {
       "url": "http://fty.888484.xyz",
       "name": "fty.888484.xyz"
     },
     {
       "url": "http://fty.888484.xyz/tv",
       "name": "fty.888484.xyz"
+    },
+    {
+      "url": "http://gh-proxy.org",
+      "name": "gh-proxy.org"
     },
     {
       "url": "http://hb.xn--yet24tmq1a.site:25252/%E4%BB%85%E4%BE%9B%E6%B5%8B%E8%AF%95",
@@ -2109,6 +2121,10 @@
       "name": "iptv.m3u"
     },
     {
+      "url": "https://muse.ai/files/1429853083538739/1220026554031542/9xu9w8hieddx6hxg8r8ejcne/mingming-tvbox.json",
+      "name": "mingming-tvbox.json"
+    },
+    {
       "url": "https://mwm.ai/apps/miraplay/6749287494",
       "name": "mwm.ai"
     },
@@ -2227,6 +2243,10 @@
     {
       "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
       "name": "api.json"
+    },
+    {
+      "url": "https://raw.giteeusercontent.com",
+      "name": "raw.giteeusercontent.com"
     },
     {
       "url": "https://raw.giteeusercontent.com/ph7368/ok/raw/master/%E5%8D%8A%E7%B3%96%E4%BB%99%E4%BA%BA.json",
@@ -2443,6 +2463,10 @@
     {
       "url": "https://raw.githubusercontent.com/zxxlxj/rex-m/main/xijing-club/pppboom-adult.json",
       "name": "pppboom-adult.json"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/zxxlxj/rex-m/main/xijing-club/xinyue4capyplayer-general.json",
+      "name": "xinyue4capyplayer-general.json"
     },
     {
       "url": "https://raw.githubusercontent.com/zxxlxj/rex-…",
@@ -2717,11 +2741,23 @@
       "name": "www.iyouhun.com"
     },
     {
+      "url": "https://www.iyouhun.com/tv/dongli",
+      "name": "www.iyouhun.com"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/duo",
+      "name": "www.iyouhun.com"
+    },
+    {
       "url": "https://www.iyouhun.com/tv/fm",
       "name": "www.iyouhun.com"
     },
     {
       "url": "https://www.iyouhun.com/tv/fty",
+      "name": "www.iyouhun.com"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/pg",
       "name": "www.iyouhun.com"
     },
     {
