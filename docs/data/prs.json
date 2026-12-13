@@ -1,8 +1,162 @@
 {
-  "capturedAt": "2026-12-12T00:00:45.332Z",
+  "capturedAt": "2026-12-13T00:00:44.247Z",
   "repo": "bosinc/katana-server",
   "windowDays": 30,
   "prs": [
+    {
+      "number": 11209,
+      "title": "Preserve historical affiliate terms without exposing a disputed or missing payee (KAT-12546)",
+      "author": "feng-1m",
+      "url": "https://github.com/bosinc/katana-server/pull/11209",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-12-12T17:30:50Z",
+      "mergedAt": "2026-12-12T17:42:48Z",
+      "labels": []
+    },
+    {
+      "number": 11208,
+      "title": "Audit historical affiliate code conflicts across curators without assigning payees (KAT-12546)",
+      "author": "feng-1m",
+      "url": "https://github.com/bosinc/katana-server/pull/11208",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-12-12T17:00:16Z",
+      "mergedAt": "2026-12-12T17:12:12Z",
+      "labels": []
+    },
+    {
+      "number": 11207,
+      "title": "Serialize affiliate URL reservations across writers and retain quarantined keys (KAT-12546)",
+      "author": "feng-1m",
+      "url": "https://github.com/bosinc/katana-server/pull/11207",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-12-12T14:52:13Z",
+      "mergedAt": "2026-12-12T16:29:25Z",
+      "labels": []
+    },
+    {
+      "number": 11206,
+      "title": "Check tracking and affiliate codes against each other before allocation (KAT-12546)",
+      "author": "feng-1m",
+      "url": "https://github.com/bosinc/katana-server/pull/11206",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-12-12T14:00:10Z",
+      "mergedAt": "2026-12-12T14:22:54Z",
+      "labels": []
+    },
+    {
+      "number": 11205,
+      "title": "Read affiliate terms by issued code and post, not payee (KAT-12546)",
+      "author": "feng-1m",
+      "url": "https://github.com/bosinc/katana-server/pull/11205",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-12-12T11:08:18Z",
+      "mergedAt": "2026-12-12T11:22:23Z",
+      "labels": []
+    },
+    {
+      "number": 11204,
+      "title": "Skip reserved affiliate codes when drawing User codes (KAT-12546)",
+      "author": "feng-1m",
+      "url": "https://github.com/bosinc/katana-server/pull/11204",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-12-12T10:30:50Z",
+      "mergedAt": "2026-12-12T10:52:39Z",
+      "labels": []
+    },
+    {
+      "number": 11203,
+      "title": "KAT-12546: Keep affiliate invitation link terms on their original post",
+      "author": "feng-1m",
+      "url": "https://github.com/bosinc/katana-server/pull/11203",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-12-12T09:26:50Z",
+      "mergedAt": "2026-12-12T10:03:52Z",
+      "labels": []
+    },
+    {
+      "number": 11202,
+      "title": "KAT-12546: Read affiliate code sources separately from recorded payees",
+      "author": "feng-1m",
+      "url": "https://github.com/bosinc/katana-server/pull/11202",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-12-12T09:04:42Z",
+      "mergedAt": "2026-12-12T09:15:28Z",
+      "labels": []
+    },
+    {
+      "number": 11200,
+      "title": "KAT-12546: Separate affiliate invitations and code attribution from buyer identity",
+      "author": "feng-1m",
+      "url": "https://github.com/bosinc/katana-server/pull/11200",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-12-12T07:47:56Z",
+      "mergedAt": "2026-12-12T08:32:36Z",
+      "labels": []
+    },
+    {
+      "number": 11199,
+      "title": "fix(affiliate): draw distinct codes for new and existing users in one batch (KAT-12546)",
+      "author": "feng-1m",
+      "url": "https://github.com/bosinc/katana-server/pull/11199",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-12-12T06:07:20Z",
+      "mergedAt": "2026-12-12T06:16:33Z",
+      "labels": []
+    },
+    {
+      "number": 11198,
+      "title": "refactor(user): share the affiliate reservation ranking with contact proof (KAT-12546)",
+      "author": "feng-1m",
+      "url": "https://github.com/bosinc/katana-server/pull/11198",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-12-12T05:47:08Z",
+      "mergedAt": "2026-12-12T05:56:25Z",
+      "labels": []
+    },
+    {
+      "number": 11160,
+      "title": "fix(auth): under guest identity v2 a proof refuses beside a restricted person row; affiliate code given once (KAT-12546)",
+      "author": "feng-1m",
+      "url": "https://github.com/bosinc/katana-server/pull/11160",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-12-10T11:57:31Z",
+      "mergedAt": "2026-12-12T04:33:53Z",
+      "labels": []
+    },
+    {
+      "number": 11191,
+      "title": "fix(app-terminal): promo gift goes to both receipt contacts (KAT-12761)",
+      "author": "feng-1m",
+      "url": "https://github.com/bosinc/katana-server/pull/11191",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-12-12T02:17:00Z",
+      "mergedAt": "2026-12-12T02:42:25Z",
+      "labels": []
+    },
+    {
+      "number": 11189,
+      "title": "fix(app-terminal): require confirmation for completed event scans",
+      "author": "wang-neo",
+      "url": "https://github.com/bosinc/katana-server/pull/11189",
+      "state": "merged",
+      "baseBranch": "release",
+      "createdAt": "2026-12-12T01:18:08Z",
+      "mergedAt": "2026-12-12T02:21:36Z",
+      "labels": []
+    },
     {
       "number": 11163,
       "title": "feat(campaigns): campaign SMS send idempotency and duplicate-destination dedupe",
@@ -3733,102 +3887,14 @@
       "labels": []
     },
     {
-      "number": 10687,
-      "title": "fix(inventory): align management and post stock with live holds",
-      "author": "wang-neo",
-      "url": "https://github.com/bosinc/katana-server/pull/10687",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-12T07:38:28Z",
-      "mergedAt": "2026-11-12T12:36:46Z",
-      "labels": []
-    },
-    {
-      "number": 10688,
-      "title": "refactor(products): drop the uniform-window multi-day pass shape (KAT-12398)",
-      "author": "feng-1m",
-      "url": "https://github.com/bosinc/katana-server/pull/10688",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-12T08:16:30Z",
-      "mergedAt": "2026-11-12T09:06:35Z",
-      "labels": []
-    },
-    {
-      "number": 10676,
-      "title": "feat(sms): add opt-out footer to marketing SMS",
+      "number": 11201,
+      "title": "fix(auth): require verified OTP for Consumer account lookup (PT-001)",
       "author": "zhiwenzhuext",
-      "url": "https://github.com/bosinc/katana-server/pull/10676",
-      "state": "merged",
+      "url": "https://github.com/bosinc/katana-server/pull/11201",
+      "state": "open",
       "baseBranch": "release",
-      "createdAt": "2026-11-11T08:36:45Z",
-      "mergedAt": "2026-11-12T07:32:55Z",
-      "labels": []
-    },
-    {
-      "number": 10677,
-      "title": "fix(orders): a guest token reaches the orders its session placed, wherever they are filed",
-      "author": "feng-1m",
-      "url": "https://github.com/bosinc/katana-server/pull/10677",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-11T08:45:26Z",
-      "mergedAt": "2026-11-12T07:23:27Z",
-      "labels": []
-    },
-    {
-      "number": 10685,
-      "title": "feat(KAT-12442): filter targeted storefront announcements on the read path",
-      "author": "wenbinmaext-create",
-      "url": "https://github.com/bosinc/katana-server/pull/10685",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-12T05:14:41Z",
-      "mergedAt": "2026-11-12T06:28:01Z",
-      "labels": []
-    },
-    {
-      "number": 10674,
-      "title": "feat(auth): mint guest session ids on the server",
-      "author": "feng-1m",
-      "url": "https://github.com/bosinc/katana-server/pull/10674",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-11T07:20:58Z",
-      "mergedAt": "2026-11-12T06:21:22Z",
-      "labels": []
-    },
-    {
-      "number": 10664,
-      "title": "feat(venue-unit): rename slot statuses to unit-status enum (KAT-12527)",
-      "author": "wang-neo",
-      "url": "https://github.com/bosinc/katana-server/pull/10664",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-10T08:04:41Z",
-      "mergedAt": "2026-11-12T02:12:11Z",
-      "labels": []
-    },
-    {
-      "number": 10684,
-      "title": "feat(store-front): make form confirmation popup optional (KAT-12416)",
-      "author": "liuao-123456",
-      "url": "https://github.com/bosinc/katana-server/pull/10684",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-12T01:03:41Z",
-      "mergedAt": "2026-11-12T02:00:32Z",
-      "labels": []
-    },
-    {
-      "number": 10679,
-      "title": "fix(KAT-12529): subtract approve-link reservations from post detail stock",
-      "author": "pengfei-wu-1mapp",
-      "url": "https://github.com/bosinc/katana-server/pull/10679",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-11T09:18:45Z",
-      "mergedAt": "2026-11-12T01:37:56Z",
+      "createdAt": "2026-12-12T08:19:58Z",
+      "mergedAt": null,
       "labels": []
     },
     {
@@ -3865,17 +3931,6 @@
       "labels": []
     },
     {
-      "number": 11160,
-      "title": "feat(affiliate): under guest identity v2 file an affiliate typed by contact on the row v2 login lands on (KAT-12546)",
-      "author": "feng-1m",
-      "url": "https://github.com/bosinc/katana-server/pull/11160",
-      "state": "open",
-      "baseBranch": "release",
-      "createdAt": "2026-12-10T11:57:31Z",
-      "mergedAt": null,
-      "labels": []
-    },
-    {
       "number": 11144,
       "title": "feat(products): add product access codes (KAT-12705)",
       "author": "liuao-123456",
@@ -3894,17 +3949,6 @@
       "state": "open",
       "baseBranch": "release",
       "createdAt": "2026-12-08T15:58:13Z",
-      "mergedAt": null,
-      "labels": []
-    },
-    {
-      "number": 11077,
-      "title": "fix(auth): require verified OTP for consumer existence lookup",
-      "author": "zhiwenzhuext",
-      "url": "https://github.com/bosinc/katana-server/pull/11077",
-      "state": "open",
-      "baseBranch": "release",
-      "createdAt": "2026-12-08T07:19:28Z",
       "mergedAt": null,
       "labels": []
     },
