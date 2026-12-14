@@ -169,6 +169,10 @@
       "name": "jxydiptv.txt"
     },
     {
+      "url": "http://192.168.50.125:8767",
+      "name": "192.168.50.125"
+    },
+    {
       "url": "http://192.168.50.125:8767/all.m3u",
       "name": "all.m3u"
     },
@@ -603,6 +607,10 @@
     {
       "url": "https://192.168.8.1:6008/disk1_part1/Movies",
       "name": "192.168.8.1"
+    },
+    {
+      "url": "https://37l4iox2wzchwtsvi76.traesite.cn",
+      "name": "37l4iox2wzchwtsvi76.traesite.cn"
     },
     {
       "url": "https://445569.pages.dev",
@@ -1921,6 +1929,10 @@
       "name": "Yingxia-1.8.6-iOS16-beta.1.ipa"
     },
     {
+      "url": "https://gitlab.com",
+      "name": "gitlab.com"
+    },
+    {
       "url": "https://guovin.github.io",
       "name": "guovin.github.io"
     },
@@ -2023,6 +2035,10 @@
     {
       "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
       "name": "jihulab.com"
+    },
+    {
+      "url": "https://jijietvbox.lol",
+      "name": "jijietvbox.lol"
     },
     {
       "url": "https://jijietvbox.lol/jieluntan-fty.json",
@@ -2221,7 +2237,15 @@
       "name": "pan.quark.cn"
     },
     {
+      "url": "https://pan.quark.cn/s/53d1a63da7a1",
+      "name": "pan.quark.cn"
+    },
+    {
       "url": "https://pan.quark.cn/s/a009ec1248bb",
+      "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.quark.cn/s/bc1c594b54a5",
       "name": "pan.quark.cn"
     },
     {
@@ -2835,6 +2859,10 @@
     {
       "url": "https://www.y456y.com",
       "name": "www.y456y.com"
+    },
+    {
+      "url": "https://www.yck2027.vip/yuedu/shuyuan/json/id/8412.json这个爱丽丝书源不能使用",
+      "name": "www.yck2027.vip"
     },
     {
       "url": "https://www.yingm.cc/dm/dm.json",
