@@ -125,6 +125,10 @@
       "name": "playlist.m3u"
     },
     {
+      "url": "http://192.168.11.100:5678",
+      "name": "192.168.11.100"
+    },
+    {
       "url": "http://192.168.222.200:7010",
       "name": "192.168.222.200"
     },
@@ -401,6 +405,10 @@
       "name": "php.946985.filegear-sg.me"
     },
     {
+      "url": "http://sorry.mianhuatang.asia:8899",
+      "name": "sorry.mianhuatang.asia"
+    },
+    {
       "url": "http://szyyds.cn",
       "name": "szyyds.cn"
     },
@@ -507,6 +515,10 @@
     {
       "url": "http://xiang.hyperphp.com",
       "name": "xiang.hyperphp.com"
+    },
+    {
+      "url": "http://xiaoya.host:5678/d/",
+      "name": "xiaoya.host"
     },
     {
       "url": "http://xn--5mqx81b535a.com",
@@ -1805,6 +1817,10 @@
       "name": "github.com"
     },
     {
+      "url": "https://github.com/OpenListTeam/OpenList-Mobile/releases项目",
+      "name": "github.com"
+    },
+    {
       "url": "https://github.com/Ranchero-Software/NetNewsWire",
       "name": "github.com"
     },
@@ -2069,6 +2085,10 @@
       "name": "images.tmdb.org"
     },
     {
+      "url": "https://iptv-hub-q7m2.web.zaka.live",
+      "name": "iptv-hub-q7m2.web.zaka.live"
+    },
+    {
       "url": "https://iptv-hub-q7m2.web.zaka.live/playlist.m3u",
       "name": "playlist.m3u"
     },
@@ -2086,6 +2106,10 @@
     },
     {
       "url": "https://iptv.catvod.com",
+      "name": "iptv.catvod.com"
+    },
+    {
+      "url": "https://iptv.catvod.com/guo.json源内的部分源出现的显示截图",
       "name": "iptv.catvod.com"
     },
     {
