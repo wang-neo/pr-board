@@ -225,6 +225,10 @@
       "name": "abc.json"
     },
     {
+      "url": "http://23.238.54.221/comicbox/comicbox.js",
+      "name": "comicbox.js"
+    },
+    {
       "url": "http://38.134.40.167:9100/sub/xzpsOpfumRG6/playlist.m3u",
       "name": "playlist.m3u"
     },
@@ -1537,6 +1541,10 @@
       "name": "migu.m3u"
     },
     {
+      "url": "https://gcore.jsdelivr.net",
+      "name": "gcore.jsdelivr.net"
+    },
+    {
       "url": "https://gcore.jsdelivr.net/gh/gaotianliuyun/gao@​master/js.json",
       "name": "js.json"
     },
@@ -1822,6 +1830,10 @@
     },
     {
       "url": "https://github.com/Ranchero-Software/NetNewsWire",
+      "name": "github.com"
+    },
+    {
+      "url": "https://github.com/Ryderwe/ReelFlow-Flutter-Releases",
       "name": "github.com"
     },
     {
