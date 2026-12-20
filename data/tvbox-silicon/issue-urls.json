@@ -73,6 +73,10 @@
       "name": "127.0.0.1"
     },
     {
+      "url": "http://139.224.44.53:1234",
+      "name": "139.224.44.53"
+    },
+    {
       "url": "http://140.210.14.201:666",
       "name": "140.210.14.201"
     },
@@ -2381,6 +2385,10 @@
       "name": "pan.baidu.com"
     },
     {
+      "url": "https://pan.baidu.com/s/1qcJ8DiyhEz1ZN2RgVyjbfw?pwd=5sit",
+      "name": "pan.baidu.com"
+    },
+    {
       "url": "https://pan.quark.cn/s/045fc17ef5ac",
       "name": "pan.quark.cn"
     },
@@ -2405,6 +2413,10 @@
       "name": "pan.quark.cn"
     },
     {
+      "url": "https://pan.quark.cn/s/45d979c26e42",
+      "name": "pan.quark.cn"
+    },
+    {
       "url": "https://pan.quark.cn/s/4eac56275952",
       "name": "pan.quark.cn"
     },
@@ -2418,6 +2430,10 @@
     },
     {
       "url": "https://pan.quark.cn/s/a009ec1248bb",
+      "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.quark.cn/s/ac50e411d051",
       "name": "pan.quark.cn"
     },
     {
