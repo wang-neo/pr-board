@@ -1,7 +1,7 @@
-🚀 *Release ready for review (For 2026.12.25 release)*
-`Code freeze: 2026-12-24 18:02 (UTC+8)`
+🚀 *Release ready for review (For 2026.12.28 release)*
+`Code freeze: 2026-12-25 20:33 (UTC+8)`
 Please confirm your code is included in the release PR(s):
-• katana-server v0.0.183 — https://github.com/bosinc/katana-server/pull/11530 (wang-neo, Menzies-Xiang, Menzies, liuleei, feng-1m, Neo, junetengext-a11y, pengfei-wu-1mapp, liuao, chengmarket)
-• katana-admin-server v0.0.124 — https://github.com/bosinc/katana-admin-server/pull/2344 (wang-neo, Menzies-Xiang, Menzies)
+• katana-server v0.0.184 — https://github.com/bosinc/katana-server/pull/11549 (wang-neo, Neo, junetengext-a11y, pengfei-wu-1mapp, Wenbin Ma, Menzies-Xiang, Menzies, Elin-Li-hub, Elin, wenbin.ma, feng-1m, liuleei, vanppo-1m, jayce.chen.ext@1m.app, liuao)
+• katana-admin-server v0.0.125 — https://github.com/bosinc/katana-admin-server/pull/2348 (wang-neo, Elin-Li-hub, Elin, liuao)
 If your change is missing, cherry-pick it onto the release branch.
-<@U09V7PB93QE> <@U0BUR2NV01J> <@U0B1ERGM8RM> <@U032U20S77F> <@U0AT2EQTPHA> <@U0B5TRGAKK7> <@U04LGTGQT33>
+<@U09V7PB93QE> <@U0AT2EQTPHA> <@U0B5TRGAKK7> <@U0CC3NLEXKK> <@U0BUR2NV01J> <@U0BRJBZPKC4> <@U032U20S77F> <@U0B1ERGM8RM> <@U0B05L4F01E> <@U0CA1BR25J7>
