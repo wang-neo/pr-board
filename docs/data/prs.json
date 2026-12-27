@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T00:00:35.814Z",
+  "capturedAt": "2026-12-27T00:00:46.408Z",
   "repo": "bosinc/katana-server",
   "windowDays": 30,
   "prs": [
@@ -5504,17 +5504,6 @@
       "labels": []
     },
     {
-      "number": 10879,
-      "title": "Revert \"Feat/kat 12652\"",
-      "author": "Elin-Li-hub",
-      "url": "https://github.com/bosinc/katana-server/pull/10879",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-26T07:39:58Z",
-      "mergedAt": "2026-11-26T07:55:06Z",
-      "labels": []
-    },
-    {
       "number": 10894,
       "title": "feat(seating): expose and snapshot display object types (KAT-12679)",
       "author": "pengfei-wu-1mapp",
@@ -5526,168 +5515,14 @@
       "labels": []
     },
     {
-      "number": 10891,
-      "title": "fix(terminal): align v2 redemption attendee notes",
-      "author": "wang-neo",
-      "url": "https://github.com/bosinc/katana-server/pull/10891",
-      "state": "merged",
+      "number": 11551,
+      "title": "feat(KAT-12790): notify Ops when Pear revenue sharing completes",
+      "author": "menzies9527",
+      "url": "https://github.com/bosinc/katana-server/pull/11551",
+      "state": "open",
       "baseBranch": "release",
-      "createdAt": "2026-11-26T10:18:45Z",
-      "mergedAt": "2026-11-26T11:10:41Z",
-      "labels": []
-    },
-    {
-      "number": 10885,
-      "title": "Revert \"fix(purchase-approval): match guest applications to an account by email only\"",
-      "author": "wang-neo",
-      "url": "https://github.com/bosinc/katana-server/pull/10885",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-26T09:40:39Z",
-      "mergedAt": "2026-11-26T10:01:05Z",
-      "labels": []
-    },
-    {
-      "number": 10889,
-      "title": "feat(scanner): show order summary on the owner's default scan link (KAT-12590)",
-      "author": "junetengext-a11y",
-      "url": "https://github.com/bosinc/katana-server/pull/10889",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-26T10:06:34Z",
-      "mergedAt": "2026-11-26T10:38:47Z",
-      "labels": []
-    },
-    {
-      "number": 10886,
-      "title": "perf(ticket-hub): reduce metadata push write amplification",
-      "author": "pengfei-wu-1mapp",
-      "url": "https://github.com/bosinc/katana-server/pull/10886",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-26T09:43:37Z",
-      "mergedAt": "2026-11-26T10:00:41Z",
-      "labels": []
-    },
-    {
-      "number": 10873,
-      "title": "Support date keywords in merchant and Venue App event search",
-      "author": "junetengext-a11y",
-      "url": "https://github.com/bosinc/katana-server/pull/10873",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-26T04:06:20Z",
-      "mergedAt": "2026-11-26T09:20:15Z",
-      "labels": []
-    },
-    {
-      "number": 10874,
-      "title": "feat(app-terminal): accept Venue App activity telemetry",
-      "author": "1m-binmax",
-      "url": "https://github.com/bosinc/katana-server/pull/10874",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-26T04:17:45Z",
-      "mergedAt": "2026-11-26T09:09:13Z",
-      "labels": []
-    },
-    {
-      "number": 10880,
-      "title": "fix(scanner): share account links and return inclusion codes (KAT-12659, KAT-12671, KAT-12673)",
-      "author": "junetengext-a11y",
-      "url": "https://github.com/bosinc/katana-server/pull/10880",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-26T07:48:42Z",
-      "mergedAt": "2026-11-26T09:05:55Z",
-      "labels": []
-    },
-    {
-      "number": 10878,
-      "title": "fix(app-terminal): send App exceptions through a dedicated Slack webhook",
-      "author": "1m-binmax",
-      "url": "https://github.com/bosinc/katana-server/pull/10878",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-26T06:57:41Z",
-      "mergedAt": "2026-11-26T08:11:04Z",
-      "labels": []
-    },
-    {
-      "number": 10876,
-      "title": "fix(notification-settings): clarify sender email restriction message",
-      "author": "zhiwenzhuext",
-      "url": "https://github.com/bosinc/katana-server/pull/10876",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-26T06:44:27Z",
-      "mergedAt": "2026-11-26T06:56:36Z",
-      "labels": []
-    },
-    {
-      "number": 10862,
-      "title": "feat(app-terminal): forward Pear App exceptions to Slack",
-      "author": "1m-binmax",
-      "url": "https://github.com/bosinc/katana-server/pull/10862",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-25T08:55:41Z",
-      "mergedAt": "2026-11-26T06:27:43Z",
-      "labels": []
-    },
-    {
-      "number": 10859,
-      "title": "Feat/kat 12652",
-      "author": "Elin-Li-hub",
-      "url": "https://github.com/bosinc/katana-server/pull/10859",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-25T08:05:09Z",
-      "mergedAt": "2026-11-26T05:39:54Z",
-      "labels": []
-    },
-    {
-      "number": 10854,
-      "title": "feat(products): persist admin ticket positions (KAT-12598)",
-      "author": "wang-neo",
-      "url": "https://github.com/bosinc/katana-server/pull/10854",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-25T07:28:29Z",
-      "mergedAt": "2026-11-26T01:46:30Z",
-      "labels": []
-    },
-    {
-      "number": 10866,
-      "title": "feat(email): show admin displayed type in ticket email (KAT-12666)",
-      "author": "zhiyong-eng",
-      "url": "https://github.com/bosinc/katana-server/pull/10866",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-25T09:54:53Z",
-      "mergedAt": "2026-11-26T01:39:48Z",
-      "labels": []
-    },
-    {
-      "number": 10869,
-      "title": "feat(scanner): order summary for ADMIN+ staff scanner links (KAT-12590)",
-      "author": "junetengext-a11y",
-      "url": "https://github.com/bosinc/katana-server/pull/10869",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-25T11:59:11Z",
-      "mergedAt": "2026-11-26T01:19:21Z",
-      "labels": []
-    },
-    {
-      "number": 10861,
-      "title": "feat(notification): restore custom sender email permission gate",
-      "author": "zhiwenzhuext",
-      "url": "https://github.com/bosinc/katana-server/pull/10861",
-      "state": "merged",
-      "baseBranch": "release",
-      "createdAt": "2026-11-25T08:50:37Z",
-      "mergedAt": "2026-11-26T01:08:55Z",
+      "createdAt": "2026-12-26T07:47:47Z",
+      "mergedAt": null,
       "labels": []
     },
     {
