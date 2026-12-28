@@ -1,7 +1,7 @@
 🚀 *Release ready for review (For 2026.12.29 release)*
-`Code freeze: 2026-12-28 18:01 (UTC+8)`
+`Code freeze: 2026-12-28 18:32 (UTC+8)`
 Please confirm your code is included in the release PR(s):
-• katana-admin-server v0.0.126 — https://github.com/bosinc/katana-admin-server/pull/2352 (wang-neo, feng-1m, vanppo-1m)
+• katana-admin-server v0.0.126 — https://github.com/bosinc/katana-admin-server/pull/2353 (wang-neo, feng-1m, vanppo-1m)
 If your change is missing, cherry-pick it onto the release branch.
 
 ❌ *Release failed:*
